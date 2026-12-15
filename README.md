@@ -11,4 +11,5 @@ Technical Skills:
 
 
 Projects
+
 I'm building a portfolio of independent and academic projects focused on data analysis, business performance, and statistical methods.
